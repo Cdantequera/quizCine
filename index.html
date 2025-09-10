@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineQuiz</title>
+    <link rel="shortcut icon" href="/img/microphone.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="game-container">
+            <div class="header">
+                <h1>CineQuiz</h1>
+                <p>Demuestra tu conocimiento cinéfilo usando tu voz</p>
+            </div>
+            
+            <div class="game-info">
+                <div class="info-box">Puntos: <span id="score">0</span></div>
+                <div class="info-box">Tiempo: <span id="time">15</span>s</div>
+                <div class="info-box">Pregunta: <span id="current-question">0</span>/10</div>
+            </div>
+            
+            <div class="question-container">
+                <h2 id="question-text">Presiona "Comenzar" para jugar</h2>
+                <div id="options" class="options"></div>
+            </div>
+            
+            <div id="message" class="message"></div>
+            
+            <div class="controls">
+                <button id="start-btn" class="btn">Comenzar</button>
+                <button id="repeat-btn" class="btn" disabled>Repetir</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
