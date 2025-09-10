@@ -59,11 +59,10 @@ Este conjunto de preguntas es perfecto para:
 
 Cada pregunta sigue este formato JSON:
 
-```json
 {
-    "question": "¿En qué película un joven descubre que es un mago y asiste a la escuela Hogwarts?",
-    "options": ["El Señor de los Anillos", "Harry Potter", "Las Crónicas de Narnia", "Percy Jackson"],
-    "answer": "Harry Potter"
+    "pregunta": "¿En qué película un joven descubre que es un mago y asiste a la escuela Hogwarts?",
+    "opciones": ["El Señor de los Anillos", "Harry Potter", "Las Crónicas de Narnia", "Percy Jackson"],
+    "respuesta": "Harry Potter"
 }
 ```
 
